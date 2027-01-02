@@ -1,7 +1,7 @@
 {
-  "civilPending": 11298010,
-  "criminalPending": 42314304,
-  "totalPending": 53612314,
-  "fetchedAt": "2027-01-01T09:21:02.412Z",
+  "civilPending": 10631656,
+  "criminalPending": 39826625,
+  "totalPending": 50458281,
+  "fetchedAt": "2027-01-02T08:48:56.041Z",
   "source": "njdg.ecourts.gov.in/njdg_v3 (server-rendered HTML)"
 }
